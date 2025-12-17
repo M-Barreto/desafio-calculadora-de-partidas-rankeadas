@@ -18,7 +18,7 @@ function saldoVitorias(vitoria, derrota) {
         nivel = "Imortal";
     }
 
-    return `O Herói tem saldo de ${saldo} e está no nível ${nivel}`;
+    return `O Herói tem saldo de ${saldo} e está no nível ${nivel}.`;
 }
 
 console.log(saldoVitorias(1000, 30));
